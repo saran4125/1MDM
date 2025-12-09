@@ -1,0 +1,19 @@
+{
+  "name": "1mdm-seller-page",
+  "version": "1.0.0",
+  "description": "Responsive replica of 1mdm.com seller page",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve ."
+  },
+  "keywords": [
+    "1mdm",
+    "seller",
+    "responsive",
+    "bootstrap"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
